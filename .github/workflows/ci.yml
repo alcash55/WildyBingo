@@ -27,6 +27,6 @@ permissions:
 
 jobs:
   ci:
-    uses: alcash55/ac-composite-actions/.github/workflows/node-ci.yml@main
+    uses: alcash55/ac-composite-actions/.github/workflows/node-ci.yml@v1.0.0
     with:
       PACKAGE_MANAGER: bun
